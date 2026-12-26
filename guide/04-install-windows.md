@@ -59,7 +59,7 @@ dism /Get-ImageInfo /ImageFile:C:\path\to\install.esd
 Apply it (use `install.wim` if that is what you have; this takes 10-30 minutes):
 
 ```powershell
-dism /Apply-Image /ImageFile:C:\path\to\install.wim /Index:6 /ApplyDir:W:\
+dism /Apply-Image /ImageFile:C:\path\to\install.esd /Index:6 /ApplyDir:W:\
 ```
 
 ## 4.5 Add the drivers and the setup files
