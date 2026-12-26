@@ -32,7 +32,7 @@
   <https://developer.android.com/tools/releases/platform-tools>. Extract them and open a terminal in that folder
   (or add it to `PATH`). Old fastboot versions are known to fail on this phone.
 - A **Windows 11 ARM64** image, version **24H2** (build 26100.4349, the one this port is tested with):
-  - an ARM64 ISO from <https://arkt-7.github.io/woawin/>, or
+  - an ARM64 ESD from <https://arkt-7.github.io/woawin/>
 
   You need the `install.wim` or `install.esd` file from its `sources` folder.
 
