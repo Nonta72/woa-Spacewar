@@ -48,13 +48,15 @@ pick another one and use it everywhere below.
 
 ## 4.4 Apply the Windows image
 
-Find the index of the edition you want (e.g. *Windows 11 Pro*):
+Don't forget to change "C:\path\to\install.esd" with the actual path to where you saved the ESD file downloaded previously.
+
+Find the index of the edition you want (e.g. *Windows 11 Pro*, which is index 6 and the default in this guide/port):
 
 ```powershell
-dism /Get-ImageInfo /ImageFile:C:\path\to\install.wim
+dism /Get-ImageInfo /ImageFile:C:\path\to\install.esd
 ```
 
-Apply it (use `install.esd` if that is what you have; this takes 10-30 minutes):
+Apply it (use `install.wim` if that is what you have; this takes 10-30 minutes):
 
 ```powershell
 dism /Apply-Image /ImageFile:C:\path\to\install.wim /Index:6 /ApplyDir:W:\
