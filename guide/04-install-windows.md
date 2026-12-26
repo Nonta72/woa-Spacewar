@@ -9,7 +9,7 @@ From the release folder:
 
 ```
 adb push tools\woa-msc.sh /tmp/
-adb shell chmod /tmp/woa-msc.sh
+adb shell chmod 755 /tmp/woa-msc.sh
 adb shell sh /tmp/woa-msc.sh on
 ```
 
